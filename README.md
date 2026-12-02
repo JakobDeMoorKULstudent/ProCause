@@ -1,6 +1,8 @@
 # ProCause
 This repository provides the code for the paper *"ProCause: Generating Counterfactual Outcomes to Evaluate Prescriptive Process Monitoring Methods"*. 
 
+> **Note on the SimBank simulator.** *The `SimBank/` folder in this repository is a snapshot of the simulator as it was used for the experiments in this paper, and is kept here so that the results can be reproduced. It is not the latest version of SimBank. For the current, maintained version (including later corrections), please use the [official SimBank repository](https://github.com/JakobDeMoorKULstudent/SimBank).*
+
 The structure of the code is as follows:
 ```
 ProCause/
